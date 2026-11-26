@@ -1,0 +1,16 @@
+﻿id_fornecedor,nome_fornecedor,cidade,uf,prazo_medio_entrega_dias
+1,Distribuidora Horizonte,Presidente Prudente,SP,5
+2,Autopeças Vale Sul,São Paulo,SP,3
+3,Comercial Estrada,Campinas,SP,5
+4,Peças Brasil Centro,Ribeirão Preto,SP,8
+5,Atacado Via Norte,Londrina,PR,13
+6,Distribuidora Rota 10,Maringá,PR,3
+7,Peças União,Curitiba,PR,10
+8,Comercial Motor Forte,Campo Grande,MS,4
+9,Auto Supply Paulista,Dourados,MS,11
+10,Atacado Rodovia,Uberlândia,MG,5
+11,Distribuidora Planalto,Belo Horizonte,MG,4
+12,Peças e Cia,Goiânia,GO,3
+13,Comercial Bom Caminho,Presidente Prudente,SP,9
+14,Auto Center Atacadista,São Paulo,SP,3
+15,Distribuidora Pioneira,Campinas,SP,11

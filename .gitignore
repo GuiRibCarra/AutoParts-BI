@@ -1,0 +1,40 @@
+
+# ==========================================
+# AutoParts BI - Git Ignore
+# ==========================================
+
+# Ambientes virtuais Python
+.venv/
+venv/
+env/
+
+# Cache e arquivos compilados Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Configuracoes de IDE
+.idea/
+.vscode/
+
+# Variaveis de ambiente e credenciais
+.env
+.env.*
+!.env.example
+
+# Arquivos temporarios
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivos temporarios do Power BI
+*.pbit~
+*.pbix~

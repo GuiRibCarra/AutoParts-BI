@@ -1,0 +1,501 @@
+﻿id_cliente,codigo_cliente,tipo_cliente,cidade,uf,segmento
+1,CLI-0001,empresa,Belo Horizonte,MG,consumidor_final
+2,CLI-0002,pessoa_fisica,São Paulo,SP,oficina
+3,CLI-0003,pessoa_fisica,Dourados,MS,oficina
+4,CLI-0004,pessoa_fisica,Campo Grande,MS,frota
+5,CLI-0005,pessoa_fisica,Maringá,PR,consumidor_final
+6,CLI-0006,pessoa_fisica,Ribeirão Preto,SP,consumidor_final
+7,CLI-0007,empresa,Londrina,PR,varejo
+8,CLI-0008,empresa,Dourados,MS,varejo
+9,CLI-0009,pessoa_fisica,Ribeirão Preto,SP,consumidor_final
+10,CLI-0010,empresa,Ribeirão Preto,SP,oficina
+11,CLI-0011,pessoa_fisica,Goiânia,GO,oficina
+12,CLI-0012,pessoa_fisica,Dourados,MS,frota
+13,CLI-0013,pessoa_fisica,Campinas,SP,consumidor_final
+14,CLI-0014,pessoa_fisica,Maringá,PR,oficina
+15,CLI-0015,pessoa_fisica,Campo Grande,MS,consumidor_final
+16,CLI-0016,pessoa_fisica,Dourados,MS,varejo
+17,CLI-0017,pessoa_fisica,Ribeirão Preto,SP,consumidor_final
+18,CLI-0018,pessoa_fisica,Campo Grande,MS,varejo
+19,CLI-0019,pessoa_fisica,Dourados,MS,oficina
+20,CLI-0020,empresa,Presidente Prudente,SP,varejo
+21,CLI-0021,pessoa_fisica,Campo Grande,MS,consumidor_final
+22,CLI-0022,pessoa_fisica,Belo Horizonte,MG,frota
+23,CLI-0023,pessoa_fisica,Campo Grande,MS,frota
+24,CLI-0024,pessoa_fisica,Presidente Prudente,SP,oficina
+25,CLI-0025,pessoa_fisica,Campo Grande,MS,oficina
+26,CLI-0026,pessoa_fisica,Campinas,SP,oficina
+27,CLI-0027,pessoa_fisica,Maringá,PR,frota
+28,CLI-0028,pessoa_fisica,Presidente Prudente,SP,consumidor_final
+29,CLI-0029,pessoa_fisica,Curitiba,PR,consumidor_final
+30,CLI-0030,empresa,Londrina,PR,oficina
+31,CLI-0031,empresa,Campo Grande,MS,oficina
+32,CLI-0032,pessoa_fisica,Campinas,SP,consumidor_final
+33,CLI-0033,pessoa_fisica,Maringá,PR,varejo
+34,CLI-0034,pessoa_fisica,Uberlândia,MG,varejo
+35,CLI-0035,pessoa_fisica,Ribeirão Preto,SP,varejo
+36,CLI-0036,pessoa_fisica,Uberlândia,MG,consumidor_final
+37,CLI-0037,pessoa_fisica,Campinas,SP,varejo
+38,CLI-0038,pessoa_fisica,Belo Horizonte,MG,oficina
+39,CLI-0039,pessoa_fisica,Ribeirão Preto,SP,frota
+40,CLI-0040,pessoa_fisica,Presidente Prudente,SP,varejo
+41,CLI-0041,pessoa_fisica,Belo Horizonte,MG,varejo
+42,CLI-0042,pessoa_fisica,Ribeirão Preto,SP,consumidor_final
+43,CLI-0043,pessoa_fisica,Curitiba,PR,frota
+44,CLI-0044,empresa,Londrina,PR,consumidor_final
+45,CLI-0045,pessoa_fisica,Londrina,PR,frota
+46,CLI-0046,pessoa_fisica,Ribeirão Preto,SP,consumidor_final
+47,CLI-0047,empresa,Curitiba,PR,oficina
+48,CLI-0048,pessoa_fisica,Londrina,PR,consumidor_final
+49,CLI-0049,empresa,Campo Grande,MS,oficina
+50,CLI-0050,pessoa_fisica,Ribeirão Preto,SP,varejo
+51,CLI-0051,pessoa_fisica,Campinas,SP,consumidor_final
+52,CLI-0052,pessoa_fisica,Maringá,PR,varejo
+53,CLI-0053,pessoa_fisica,Curitiba,PR,frota
+54,CLI-0054,pessoa_fisica,Belo Horizonte,MG,frota
+55,CLI-0055,pessoa_fisica,Campinas,SP,frota
+56,CLI-0056,empresa,Ribeirão Preto,SP,varejo
+57,CLI-0057,pessoa_fisica,Dourados,MS,oficina
+58,CLI-0058,empresa,Ribeirão Preto,SP,frota
+59,CLI-0059,pessoa_fisica,Goiânia,GO,oficina
+60,CLI-0060,pessoa_fisica,Ribeirão Preto,SP,frota
+61,CLI-0061,pessoa_fisica,Campinas,SP,varejo
+62,CLI-0062,pessoa_fisica,Maringá,PR,oficina
+63,CLI-0063,pessoa_fisica,Curitiba,PR,frota
+64,CLI-0064,empresa,Curitiba,PR,oficina
+65,CLI-0065,pessoa_fisica,Belo Horizonte,MG,oficina
+66,CLI-0066,pessoa_fisica,Campinas,SP,consumidor_final
+67,CLI-0067,pessoa_fisica,Londrina,PR,oficina
+68,CLI-0068,empresa,Belo Horizonte,MG,consumidor_final
+69,CLI-0069,pessoa_fisica,Ribeirão Preto,SP,frota
+70,CLI-0070,pessoa_fisica,São Paulo,SP,consumidor_final
+71,CLI-0071,empresa,Curitiba,PR,varejo
+72,CLI-0072,pessoa_fisica,Maringá,PR,consumidor_final
+73,CLI-0073,pessoa_fisica,Presidente Prudente,SP,consumidor_final
+74,CLI-0074,pessoa_fisica,São Paulo,SP,consumidor_final
+75,CLI-0075,pessoa_fisica,Belo Horizonte,MG,varejo
+76,CLI-0076,pessoa_fisica,Campinas,SP,consumidor_final
+77,CLI-0077,pessoa_fisica,Belo Horizonte,MG,varejo
+78,CLI-0078,pessoa_fisica,Dourados,MS,consumidor_final
+79,CLI-0079,pessoa_fisica,Londrina,PR,consumidor_final
+80,CLI-0080,pessoa_fisica,Ribeirão Preto,SP,varejo
+81,CLI-0081,pessoa_fisica,Maringá,PR,consumidor_final
+82,CLI-0082,pessoa_fisica,Campo Grande,MS,frota
+83,CLI-0083,empresa,Belo Horizonte,MG,consumidor_final
+84,CLI-0084,pessoa_fisica,São Paulo,SP,frota
+85,CLI-0085,pessoa_fisica,Ribeirão Preto,SP,consumidor_final
+86,CLI-0086,pessoa_fisica,Belo Horizonte,MG,consumidor_final
+87,CLI-0087,pessoa_fisica,Dourados,MS,oficina
+88,CLI-0088,pessoa_fisica,Goiânia,GO,varejo
+89,CLI-0089,pessoa_fisica,São Paulo,SP,frota
+90,CLI-0090,empresa,Ribeirão Preto,SP,frota
+91,CLI-0091,pessoa_fisica,Curitiba,PR,frota
+92,CLI-0092,pessoa_fisica,Presidente Prudente,SP,consumidor_final
+93,CLI-0093,pessoa_fisica,Curitiba,PR,consumidor_final
+94,CLI-0094,pessoa_fisica,Maringá,PR,varejo
+95,CLI-0095,pessoa_fisica,Belo Horizonte,MG,frota
+96,CLI-0096,pessoa_fisica,Dourados,MS,oficina
+97,CLI-0097,pessoa_fisica,Maringá,PR,varejo
+98,CLI-0098,pessoa_fisica,Belo Horizonte,MG,consumidor_final
+99,CLI-0099,pessoa_fisica,Dourados,MS,consumidor_final
+100,CLI-0100,pessoa_fisica,Dourados,MS,frota
+101,CLI-0101,pessoa_fisica,Belo Horizonte,MG,oficina
+102,CLI-0102,empresa,Dourados,MS,consumidor_final
+103,CLI-0103,pessoa_fisica,Campinas,SP,consumidor_final
+104,CLI-0104,pessoa_fisica,São Paulo,SP,oficina
+105,CLI-0105,pessoa_fisica,Goiânia,GO,varejo
+106,CLI-0106,pessoa_fisica,Goiânia,GO,consumidor_final
+107,CLI-0107,empresa,Belo Horizonte,MG,oficina
+108,CLI-0108,empresa,Maringá,PR,frota
+109,CLI-0109,pessoa_fisica,Ribeirão Preto,SP,consumidor_final
+110,CLI-0110,pessoa_fisica,Campo Grande,MS,consumidor_final
+111,CLI-0111,pessoa_fisica,Maringá,PR,oficina
+112,CLI-0112,pessoa_fisica,Dourados,MS,frota
+113,CLI-0113,pessoa_fisica,Ribeirão Preto,SP,frota
+114,CLI-0114,pessoa_fisica,Campo Grande,MS,frota
+115,CLI-0115,pessoa_fisica,Ribeirão Preto,SP,frota
+116,CLI-0116,pessoa_fisica,Maringá,PR,frota
+117,CLI-0117,pessoa_fisica,Belo Horizonte,MG,consumidor_final
+118,CLI-0118,pessoa_fisica,Uberlândia,MG,consumidor_final
+119,CLI-0119,pessoa_fisica,Belo Horizonte,MG,oficina
+120,CLI-0120,pessoa_fisica,Uberlândia,MG,frota
+121,CLI-0121,empresa,Belo Horizonte,MG,frota
+122,CLI-0122,empresa,Campinas,SP,oficina
+123,CLI-0123,pessoa_fisica,Goiânia,GO,oficina
+124,CLI-0124,pessoa_fisica,Presidente Prudente,SP,varejo
+125,CLI-0125,pessoa_fisica,Goiânia,GO,consumidor_final
+126,CLI-0126,pessoa_fisica,Ribeirão Preto,SP,consumidor_final
+127,CLI-0127,pessoa_fisica,Presidente Prudente,SP,consumidor_final
+128,CLI-0128,pessoa_fisica,Maringá,PR,frota
+129,CLI-0129,pessoa_fisica,São Paulo,SP,consumidor_final
+130,CLI-0130,pessoa_fisica,Goiânia,GO,frota
+131,CLI-0131,pessoa_fisica,Curitiba,PR,oficina
+132,CLI-0132,pessoa_fisica,Dourados,MS,oficina
+133,CLI-0133,pessoa_fisica,Curitiba,PR,oficina
+134,CLI-0134,pessoa_fisica,Dourados,MS,frota
+135,CLI-0135,pessoa_fisica,Campinas,SP,consumidor_final
+136,CLI-0136,empresa,Curitiba,PR,consumidor_final
+137,CLI-0137,pessoa_fisica,Campo Grande,MS,frota
+138,CLI-0138,empresa,Presidente Prudente,SP,varejo
+139,CLI-0139,pessoa_fisica,Maringá,PR,consumidor_final
+140,CLI-0140,pessoa_fisica,Curitiba,PR,consumidor_final
+141,CLI-0141,pessoa_fisica,Londrina,PR,consumidor_final
+142,CLI-0142,pessoa_fisica,Ribeirão Preto,SP,oficina
+143,CLI-0143,pessoa_fisica,Belo Horizonte,MG,frota
+144,CLI-0144,empresa,Curitiba,PR,frota
+145,CLI-0145,pessoa_fisica,Belo Horizonte,MG,frota
+146,CLI-0146,pessoa_fisica,Ribeirão Preto,SP,varejo
+147,CLI-0147,pessoa_fisica,Uberlândia,MG,consumidor_final
+148,CLI-0148,empresa,Londrina,PR,oficina
+149,CLI-0149,empresa,Ribeirão Preto,SP,consumidor_final
+150,CLI-0150,pessoa_fisica,Ribeirão Preto,SP,oficina
+151,CLI-0151,pessoa_fisica,São Paulo,SP,consumidor_final
+152,CLI-0152,pessoa_fisica,Dourados,MS,consumidor_final
+153,CLI-0153,pessoa_fisica,Maringá,PR,varejo
+154,CLI-0154,empresa,São Paulo,SP,frota
+155,CLI-0155,pessoa_fisica,Curitiba,PR,frota
+156,CLI-0156,empresa,Goiânia,GO,varejo
+157,CLI-0157,pessoa_fisica,Goiânia,GO,frota
+158,CLI-0158,pessoa_fisica,Campo Grande,MS,oficina
+159,CLI-0159,pessoa_fisica,Goiânia,GO,consumidor_final
+160,CLI-0160,pessoa_fisica,Campinas,SP,frota
+161,CLI-0161,empresa,Belo Horizonte,MG,frota
+162,CLI-0162,pessoa_fisica,Campo Grande,MS,frota
+163,CLI-0163,empresa,Maringá,PR,frota
+164,CLI-0164,pessoa_fisica,Curitiba,PR,oficina
+165,CLI-0165,empresa,Curitiba,PR,varejo
+166,CLI-0166,pessoa_fisica,Campinas,SP,oficina
+167,CLI-0167,pessoa_fisica,Londrina,PR,oficina
+168,CLI-0168,pessoa_fisica,Campo Grande,MS,oficina
+169,CLI-0169,pessoa_fisica,Ribeirão Preto,SP,consumidor_final
+170,CLI-0170,pessoa_fisica,Londrina,PR,frota
+171,CLI-0171,pessoa_fisica,Presidente Prudente,SP,oficina
+172,CLI-0172,pessoa_fisica,Presidente Prudente,SP,varejo
+173,CLI-0173,pessoa_fisica,Curitiba,PR,consumidor_final
+174,CLI-0174,pessoa_fisica,Uberlândia,MG,consumidor_final
+175,CLI-0175,empresa,Curitiba,PR,oficina
+176,CLI-0176,pessoa_fisica,Londrina,PR,consumidor_final
+177,CLI-0177,pessoa_fisica,Goiânia,GO,oficina
+178,CLI-0178,empresa,Presidente Prudente,SP,varejo
+179,CLI-0179,pessoa_fisica,Ribeirão Preto,SP,oficina
+180,CLI-0180,pessoa_fisica,Ribeirão Preto,SP,oficina
+181,CLI-0181,empresa,Curitiba,PR,consumidor_final
+182,CLI-0182,pessoa_fisica,São Paulo,SP,oficina
+183,CLI-0183,empresa,Belo Horizonte,MG,oficina
+184,CLI-0184,pessoa_fisica,Belo Horizonte,MG,varejo
+185,CLI-0185,pessoa_fisica,Maringá,PR,varejo
+186,CLI-0186,pessoa_fisica,Curitiba,PR,frota
+187,CLI-0187,pessoa_fisica,Campinas,SP,frota
+188,CLI-0188,pessoa_fisica,Curitiba,PR,frota
+189,CLI-0189,pessoa_fisica,Presidente Prudente,SP,oficina
+190,CLI-0190,pessoa_fisica,Belo Horizonte,MG,oficina
+191,CLI-0191,pessoa_fisica,Presidente Prudente,SP,oficina
+192,CLI-0192,pessoa_fisica,Curitiba,PR,frota
+193,CLI-0193,pessoa_fisica,Campo Grande,MS,varejo
+194,CLI-0194,pessoa_fisica,Curitiba,PR,frota
+195,CLI-0195,pessoa_fisica,Ribeirão Preto,SP,varejo
+196,CLI-0196,pessoa_fisica,Londrina,PR,frota
+197,CLI-0197,empresa,Maringá,PR,varejo
+198,CLI-0198,pessoa_fisica,Goiânia,GO,varejo
+199,CLI-0199,empresa,Campinas,SP,varejo
+200,CLI-0200,pessoa_fisica,Ribeirão Preto,SP,frota
+201,CLI-0201,pessoa_fisica,Curitiba,PR,consumidor_final
+202,CLI-0202,empresa,Campo Grande,MS,frota
+203,CLI-0203,pessoa_fisica,Ribeirão Preto,SP,consumidor_final
+204,CLI-0204,pessoa_fisica,Curitiba,PR,oficina
+205,CLI-0205,pessoa_fisica,Uberlândia,MG,oficina
+206,CLI-0206,pessoa_fisica,Londrina,PR,oficina
+207,CLI-0207,pessoa_fisica,Maringá,PR,oficina
+208,CLI-0208,empresa,Curitiba,PR,frota
+209,CLI-0209,empresa,São Paulo,SP,consumidor_final
+210,CLI-0210,empresa,Dourados,MS,varejo
+211,CLI-0211,empresa,Dourados,MS,varejo
+212,CLI-0212,pessoa_fisica,São Paulo,SP,consumidor_final
+213,CLI-0213,pessoa_fisica,Belo Horizonte,MG,frota
+214,CLI-0214,pessoa_fisica,Londrina,PR,oficina
+215,CLI-0215,pessoa_fisica,Belo Horizonte,MG,consumidor_final
+216,CLI-0216,empresa,Curitiba,PR,consumidor_final
+217,CLI-0217,empresa,Goiânia,GO,oficina
+218,CLI-0218,pessoa_fisica,Londrina,PR,frota
+219,CLI-0219,pessoa_fisica,Curitiba,PR,varejo
+220,CLI-0220,empresa,Curitiba,PR,consumidor_final
+221,CLI-0221,pessoa_fisica,Uberlândia,MG,frota
+222,CLI-0222,empresa,Campo Grande,MS,oficina
+223,CLI-0223,pessoa_fisica,Presidente Prudente,SP,varejo
+224,CLI-0224,pessoa_fisica,Curitiba,PR,consumidor_final
+225,CLI-0225,pessoa_fisica,Uberlândia,MG,frota
+226,CLI-0226,pessoa_fisica,Campinas,SP,oficina
+227,CLI-0227,pessoa_fisica,São Paulo,SP,varejo
+228,CLI-0228,pessoa_fisica,Maringá,PR,frota
+229,CLI-0229,pessoa_fisica,Uberlândia,MG,consumidor_final
+230,CLI-0230,pessoa_fisica,Presidente Prudente,SP,frota
+231,CLI-0231,pessoa_fisica,Uberlândia,MG,varejo
+232,CLI-0232,pessoa_fisica,Campo Grande,MS,consumidor_final
+233,CLI-0233,empresa,Londrina,PR,consumidor_final
+234,CLI-0234,empresa,Ribeirão Preto,SP,oficina
+235,CLI-0235,empresa,Maringá,PR,oficina
+236,CLI-0236,pessoa_fisica,Goiânia,GO,oficina
+237,CLI-0237,empresa,Curitiba,PR,varejo
+238,CLI-0238,pessoa_fisica,Goiânia,GO,frota
+239,CLI-0239,pessoa_fisica,Belo Horizonte,MG,consumidor_final
+240,CLI-0240,pessoa_fisica,São Paulo,SP,oficina
+241,CLI-0241,pessoa_fisica,Campo Grande,MS,consumidor_final
+242,CLI-0242,pessoa_fisica,Belo Horizonte,MG,frota
+243,CLI-0243,empresa,Uberlândia,MG,consumidor_final
+244,CLI-0244,pessoa_fisica,Campo Grande,MS,oficina
+245,CLI-0245,pessoa_fisica,Londrina,PR,oficina
+246,CLI-0246,pessoa_fisica,Ribeirão Preto,SP,consumidor_final
+247,CLI-0247,pessoa_fisica,Campo Grande,MS,varejo
+248,CLI-0248,pessoa_fisica,Presidente Prudente,SP,varejo
+249,CLI-0249,empresa,Londrina,PR,varejo
+250,CLI-0250,pessoa_fisica,Ribeirão Preto,SP,consumidor_final
+251,CLI-0251,pessoa_fisica,Curitiba,PR,varejo
+252,CLI-0252,pessoa_fisica,Curitiba,PR,varejo
+253,CLI-0253,pessoa_fisica,Uberlândia,MG,varejo
+254,CLI-0254,pessoa_fisica,Belo Horizonte,MG,varejo
+255,CLI-0255,empresa,Dourados,MS,frota
+256,CLI-0256,pessoa_fisica,Uberlândia,MG,oficina
+257,CLI-0257,pessoa_fisica,Presidente Prudente,SP,varejo
+258,CLI-0258,pessoa_fisica,Londrina,PR,frota
+259,CLI-0259,pessoa_fisica,Campo Grande,MS,varejo
+260,CLI-0260,empresa,Campo Grande,MS,consumidor_final
+261,CLI-0261,pessoa_fisica,Dourados,MS,varejo
+262,CLI-0262,pessoa_fisica,Goiânia,GO,oficina
+263,CLI-0263,pessoa_fisica,Belo Horizonte,MG,varejo
+264,CLI-0264,pessoa_fisica,Londrina,PR,consumidor_final
+265,CLI-0265,pessoa_fisica,Dourados,MS,varejo
+266,CLI-0266,pessoa_fisica,Presidente Prudente,SP,oficina
+267,CLI-0267,pessoa_fisica,Belo Horizonte,MG,consumidor_final
+268,CLI-0268,pessoa_fisica,Curitiba,PR,varejo
+269,CLI-0269,empresa,Dourados,MS,oficina
+270,CLI-0270,pessoa_fisica,Uberlândia,MG,frota
+271,CLI-0271,pessoa_fisica,Curitiba,PR,consumidor_final
+272,CLI-0272,pessoa_fisica,Campinas,SP,varejo
+273,CLI-0273,pessoa_fisica,Presidente Prudente,SP,oficina
+274,CLI-0274,pessoa_fisica,Belo Horizonte,MG,consumidor_final
+275,CLI-0275,pessoa_fisica,Londrina,PR,frota
+276,CLI-0276,empresa,Curitiba,PR,oficina
+277,CLI-0277,empresa,Goiânia,GO,consumidor_final
+278,CLI-0278,pessoa_fisica,São Paulo,SP,oficina
+279,CLI-0279,pessoa_fisica,São Paulo,SP,oficina
+280,CLI-0280,pessoa_fisica,Curitiba,PR,frota
+281,CLI-0281,pessoa_fisica,Campinas,SP,consumidor_final
+282,CLI-0282,empresa,Londrina,PR,frota
+283,CLI-0283,empresa,Goiânia,GO,consumidor_final
+284,CLI-0284,empresa,Presidente Prudente,SP,oficina
+285,CLI-0285,empresa,Uberlândia,MG,consumidor_final
+286,CLI-0286,pessoa_fisica,Campo Grande,MS,frota
+287,CLI-0287,pessoa_fisica,Goiânia,GO,oficina
+288,CLI-0288,pessoa_fisica,São Paulo,SP,frota
+289,CLI-0289,empresa,Goiânia,GO,oficina
+290,CLI-0290,pessoa_fisica,Londrina,PR,consumidor_final
+291,CLI-0291,pessoa_fisica,Londrina,PR,oficina
+292,CLI-0292,pessoa_fisica,Dourados,MS,oficina
+293,CLI-0293,empresa,Goiânia,GO,consumidor_final
+294,CLI-0294,pessoa_fisica,Dourados,MS,consumidor_final
+295,CLI-0295,pessoa_fisica,Presidente Prudente,SP,frota
+296,CLI-0296,pessoa_fisica,Campo Grande,MS,oficina
+297,CLI-0297,pessoa_fisica,Curitiba,PR,oficina
+298,CLI-0298,pessoa_fisica,Presidente Prudente,SP,varejo
+299,CLI-0299,pessoa_fisica,Dourados,MS,varejo
+300,CLI-0300,pessoa_fisica,Londrina,PR,frota
+301,CLI-0301,pessoa_fisica,Curitiba,PR,consumidor_final
+302,CLI-0302,pessoa_fisica,São Paulo,SP,varejo
+303,CLI-0303,empresa,São Paulo,SP,varejo
+304,CLI-0304,pessoa_fisica,Goiânia,GO,varejo
+305,CLI-0305,pessoa_fisica,Campinas,SP,frota
+306,CLI-0306,pessoa_fisica,Curitiba,PR,varejo
+307,CLI-0307,pessoa_fisica,Goiânia,GO,varejo
+308,CLI-0308,pessoa_fisica,Curitiba,PR,frota
+309,CLI-0309,pessoa_fisica,Maringá,PR,frota
+310,CLI-0310,pessoa_fisica,Uberlândia,MG,frota
+311,CLI-0311,pessoa_fisica,Londrina,PR,oficina
+312,CLI-0312,pessoa_fisica,Uberlândia,MG,frota
+313,CLI-0313,pessoa_fisica,São Paulo,SP,oficina
+314,CLI-0314,pessoa_fisica,Maringá,PR,varejo
+315,CLI-0315,pessoa_fisica,Campo Grande,MS,varejo
+316,CLI-0316,empresa,Curitiba,PR,oficina
+317,CLI-0317,pessoa_fisica,Ribeirão Preto,SP,consumidor_final
+318,CLI-0318,empresa,Campo Grande,MS,oficina
+319,CLI-0319,empresa,Uberlândia,MG,consumidor_final
+320,CLI-0320,pessoa_fisica,Londrina,PR,oficina
+321,CLI-0321,pessoa_fisica,Campinas,SP,oficina
+322,CLI-0322,pessoa_fisica,São Paulo,SP,frota
+323,CLI-0323,empresa,Uberlândia,MG,oficina
+324,CLI-0324,empresa,Maringá,PR,varejo
+325,CLI-0325,empresa,Uberlândia,MG,oficina
+326,CLI-0326,pessoa_fisica,Curitiba,PR,frota
+327,CLI-0327,empresa,Campo Grande,MS,oficina
+328,CLI-0328,pessoa_fisica,São Paulo,SP,consumidor_final
+329,CLI-0329,pessoa_fisica,Presidente Prudente,SP,oficina
+330,CLI-0330,empresa,Uberlândia,MG,oficina
+331,CLI-0331,pessoa_fisica,Belo Horizonte,MG,frota
+332,CLI-0332,pessoa_fisica,Dourados,MS,frota
+333,CLI-0333,pessoa_fisica,Goiânia,GO,consumidor_final
+334,CLI-0334,pessoa_fisica,Campo Grande,MS,frota
+335,CLI-0335,pessoa_fisica,Belo Horizonte,MG,varejo
+336,CLI-0336,pessoa_fisica,Ribeirão Preto,SP,oficina
+337,CLI-0337,pessoa_fisica,Belo Horizonte,MG,consumidor_final
+338,CLI-0338,empresa,Ribeirão Preto,SP,varejo
+339,CLI-0339,pessoa_fisica,São Paulo,SP,varejo
+340,CLI-0340,pessoa_fisica,Campo Grande,MS,consumidor_final
+341,CLI-0341,pessoa_fisica,Dourados,MS,frota
+342,CLI-0342,pessoa_fisica,Campo Grande,MS,consumidor_final
+343,CLI-0343,pessoa_fisica,Curitiba,PR,varejo
+344,CLI-0344,pessoa_fisica,Maringá,PR,frota
+345,CLI-0345,empresa,Belo Horizonte,MG,consumidor_final
+346,CLI-0346,pessoa_fisica,Dourados,MS,oficina
+347,CLI-0347,pessoa_fisica,Uberlândia,MG,oficina
+348,CLI-0348,pessoa_fisica,Londrina,PR,consumidor_final
+349,CLI-0349,pessoa_fisica,São Paulo,SP,consumidor_final
+350,CLI-0350,pessoa_fisica,Presidente Prudente,SP,frota
+351,CLI-0351,empresa,Ribeirão Preto,SP,oficina
+352,CLI-0352,pessoa_fisica,Presidente Prudente,SP,frota
+353,CLI-0353,pessoa_fisica,Curitiba,PR,frota
+354,CLI-0354,pessoa_fisica,Maringá,PR,varejo
+355,CLI-0355,empresa,Uberlândia,MG,varejo
+356,CLI-0356,pessoa_fisica,Presidente Prudente,SP,frota
+357,CLI-0357,pessoa_fisica,Campo Grande,MS,oficina
+358,CLI-0358,pessoa_fisica,Campo Grande,MS,oficina
+359,CLI-0359,pessoa_fisica,Dourados,MS,oficina
+360,CLI-0360,pessoa_fisica,Campinas,SP,consumidor_final
+361,CLI-0361,pessoa_fisica,Londrina,PR,oficina
+362,CLI-0362,pessoa_fisica,Presidente Prudente,SP,oficina
+363,CLI-0363,pessoa_fisica,São Paulo,SP,consumidor_final
+364,CLI-0364,empresa,Uberlândia,MG,frota
+365,CLI-0365,pessoa_fisica,Dourados,MS,varejo
+366,CLI-0366,empresa,Londrina,PR,varejo
+367,CLI-0367,empresa,Ribeirão Preto,SP,frota
+368,CLI-0368,pessoa_fisica,Goiânia,GO,frota
+369,CLI-0369,pessoa_fisica,Curitiba,PR,frota
+370,CLI-0370,pessoa_fisica,Uberlândia,MG,varejo
+371,CLI-0371,pessoa_fisica,Belo Horizonte,MG,consumidor_final
+372,CLI-0372,pessoa_fisica,São Paulo,SP,oficina
+373,CLI-0373,pessoa_fisica,Belo Horizonte,MG,consumidor_final
+374,CLI-0374,pessoa_fisica,Campinas,SP,oficina
+375,CLI-0375,pessoa_fisica,Campo Grande,MS,varejo
+376,CLI-0376,empresa,Londrina,PR,oficina
+377,CLI-0377,pessoa_fisica,Goiânia,GO,frota
+378,CLI-0378,pessoa_fisica,Maringá,PR,oficina
+379,CLI-0379,pessoa_fisica,Curitiba,PR,frota
+380,CLI-0380,pessoa_fisica,Belo Horizonte,MG,oficina
+381,CLI-0381,pessoa_fisica,Goiânia,GO,consumidor_final
+382,CLI-0382,pessoa_fisica,Dourados,MS,varejo
+383,CLI-0383,pessoa_fisica,Uberlândia,MG,consumidor_final
+384,CLI-0384,pessoa_fisica,Dourados,MS,consumidor_final
+385,CLI-0385,empresa,Ribeirão Preto,SP,frota
+386,CLI-0386,pessoa_fisica,Curitiba,PR,consumidor_final
+387,CLI-0387,pessoa_fisica,São Paulo,SP,oficina
+388,CLI-0388,pessoa_fisica,Belo Horizonte,MG,consumidor_final
+389,CLI-0389,empresa,Londrina,PR,frota
+390,CLI-0390,pessoa_fisica,Uberlândia,MG,oficina
+391,CLI-0391,pessoa_fisica,Ribeirão Preto,SP,frota
+392,CLI-0392,pessoa_fisica,Campinas,SP,oficina
+393,CLI-0393,pessoa_fisica,Campinas,SP,consumidor_final
+394,CLI-0394,pessoa_fisica,Belo Horizonte,MG,frota
+395,CLI-0395,pessoa_fisica,Presidente Prudente,SP,oficina
+396,CLI-0396,pessoa_fisica,Maringá,PR,consumidor_final
+397,CLI-0397,empresa,Campo Grande,MS,frota
+398,CLI-0398,pessoa_fisica,Presidente Prudente,SP,consumidor_final
+399,CLI-0399,pessoa_fisica,Campo Grande,MS,frota
+400,CLI-0400,pessoa_fisica,Goiânia,GO,oficina
+401,CLI-0401,pessoa_fisica,São Paulo,SP,consumidor_final
+402,CLI-0402,pessoa_fisica,Goiânia,GO,oficina
+403,CLI-0403,empresa,Maringá,PR,oficina
+404,CLI-0404,pessoa_fisica,Campo Grande,MS,oficina
+405,CLI-0405,pessoa_fisica,Goiânia,GO,consumidor_final
+406,CLI-0406,pessoa_fisica,Uberlândia,MG,consumidor_final
+407,CLI-0407,pessoa_fisica,Presidente Prudente,SP,oficina
+408,CLI-0408,pessoa_fisica,São Paulo,SP,frota
+409,CLI-0409,pessoa_fisica,São Paulo,SP,consumidor_final
+410,CLI-0410,empresa,Ribeirão Preto,SP,oficina
+411,CLI-0411,pessoa_fisica,Londrina,PR,frota
+412,CLI-0412,pessoa_fisica,Maringá,PR,consumidor_final
+413,CLI-0413,pessoa_fisica,Curitiba,PR,varejo
+414,CLI-0414,empresa,Goiânia,GO,consumidor_final
+415,CLI-0415,pessoa_fisica,Presidente Prudente,SP,consumidor_final
+416,CLI-0416,pessoa_fisica,Dourados,MS,frota
+417,CLI-0417,pessoa_fisica,Ribeirão Preto,SP,consumidor_final
+418,CLI-0418,empresa,Uberlândia,MG,consumidor_final
+419,CLI-0419,empresa,Dourados,MS,consumidor_final
+420,CLI-0420,empresa,Dourados,MS,frota
+421,CLI-0421,pessoa_fisica,Campinas,SP,frota
+422,CLI-0422,empresa,Belo Horizonte,MG,consumidor_final
+423,CLI-0423,pessoa_fisica,Uberlândia,MG,consumidor_final
+424,CLI-0424,pessoa_fisica,Campinas,SP,varejo
+425,CLI-0425,pessoa_fisica,Campinas,SP,varejo
+426,CLI-0426,pessoa_fisica,Goiânia,GO,frota
+427,CLI-0427,pessoa_fisica,Presidente Prudente,SP,consumidor_final
+428,CLI-0428,pessoa_fisica,Dourados,MS,varejo
+429,CLI-0429,pessoa_fisica,Campo Grande,MS,oficina
+430,CLI-0430,pessoa_fisica,Londrina,PR,oficina
+431,CLI-0431,pessoa_fisica,Goiânia,GO,varejo
+432,CLI-0432,empresa,Uberlândia,MG,consumidor_final
+433,CLI-0433,pessoa_fisica,Campo Grande,MS,consumidor_final
+434,CLI-0434,pessoa_fisica,São Paulo,SP,consumidor_final
+435,CLI-0435,pessoa_fisica,Maringá,PR,oficina
+436,CLI-0436,pessoa_fisica,Uberlândia,MG,varejo
+437,CLI-0437,pessoa_fisica,Maringá,PR,consumidor_final
+438,CLI-0438,pessoa_fisica,Londrina,PR,consumidor_final
+439,CLI-0439,pessoa_fisica,Belo Horizonte,MG,varejo
+440,CLI-0440,pessoa_fisica,Goiânia,GO,oficina
+441,CLI-0441,pessoa_fisica,Dourados,MS,varejo
+442,CLI-0442,pessoa_fisica,Uberlândia,MG,frota
+443,CLI-0443,pessoa_fisica,Maringá,PR,frota
+444,CLI-0444,pessoa_fisica,Uberlândia,MG,oficina
+445,CLI-0445,pessoa_fisica,Campo Grande,MS,oficina
+446,CLI-0446,pessoa_fisica,Belo Horizonte,MG,consumidor_final
+447,CLI-0447,pessoa_fisica,Maringá,PR,frota
+448,CLI-0448,pessoa_fisica,São Paulo,SP,varejo
+449,CLI-0449,pessoa_fisica,Belo Horizonte,MG,frota
+450,CLI-0450,pessoa_fisica,Uberlândia,MG,consumidor_final
+451,CLI-0451,pessoa_fisica,Campinas,SP,frota
+452,CLI-0452,pessoa_fisica,Dourados,MS,varejo
+453,CLI-0453,empresa,Maringá,PR,consumidor_final
+454,CLI-0454,pessoa_fisica,Curitiba,PR,frota
+455,CLI-0455,pessoa_fisica,Dourados,MS,consumidor_final
+456,CLI-0456,pessoa_fisica,Dourados,MS,oficina
+457,CLI-0457,empresa,Campo Grande,MS,varejo
+458,CLI-0458,pessoa_fisica,Belo Horizonte,MG,consumidor_final
+459,CLI-0459,empresa,Dourados,MS,oficina
+460,CLI-0460,pessoa_fisica,Presidente Prudente,SP,frota
+461,CLI-0461,pessoa_fisica,Presidente Prudente,SP,frota
+462,CLI-0462,pessoa_fisica,Campo Grande,MS,oficina
+463,CLI-0463,pessoa_fisica,Campinas,SP,frota
+464,CLI-0464,pessoa_fisica,Campinas,SP,oficina
+465,CLI-0465,pessoa_fisica,Dourados,MS,varejo
+466,CLI-0466,empresa,Curitiba,PR,oficina
+467,CLI-0467,pessoa_fisica,Dourados,MS,consumidor_final
+468,CLI-0468,pessoa_fisica,Curitiba,PR,frota
+469,CLI-0469,pessoa_fisica,Belo Horizonte,MG,oficina
+470,CLI-0470,pessoa_fisica,Belo Horizonte,MG,consumidor_final
+471,CLI-0471,pessoa_fisica,Maringá,PR,varejo
+472,CLI-0472,pessoa_fisica,Campinas,SP,consumidor_final
+473,CLI-0473,pessoa_fisica,Dourados,MS,varejo
+474,CLI-0474,pessoa_fisica,Londrina,PR,varejo
+475,CLI-0475,pessoa_fisica,Curitiba,PR,frota
+476,CLI-0476,pessoa_fisica,Ribeirão Preto,SP,oficina
+477,CLI-0477,pessoa_fisica,Campo Grande,MS,frota
+478,CLI-0478,pessoa_fisica,Dourados,MS,oficina
+479,CLI-0479,empresa,Belo Horizonte,MG,frota
+480,CLI-0480,pessoa_fisica,Maringá,PR,varejo
+481,CLI-0481,empresa,Presidente Prudente,SP,varejo
+482,CLI-0482,pessoa_fisica,Maringá,PR,consumidor_final
+483,CLI-0483,pessoa_fisica,São Paulo,SP,oficina
+484,CLI-0484,pessoa_fisica,Campinas,SP,frota
+485,CLI-0485,pessoa_fisica,São Paulo,SP,oficina
+486,CLI-0486,pessoa_fisica,Belo Horizonte,MG,oficina
+487,CLI-0487,pessoa_fisica,Curitiba,PR,oficina
+488,CLI-0488,empresa,Dourados,MS,varejo
+489,CLI-0489,pessoa_fisica,Uberlândia,MG,varejo
+490,CLI-0490,pessoa_fisica,Campo Grande,MS,consumidor_final
+491,CLI-0491,pessoa_fisica,Curitiba,PR,consumidor_final
+492,CLI-0492,pessoa_fisica,Dourados,MS,consumidor_final
+493,CLI-0493,empresa,Campinas,SP,oficina
+494,CLI-0494,pessoa_fisica,São Paulo,SP,varejo
+495,CLI-0495,empresa,São Paulo,SP,oficina
+496,CLI-0496,pessoa_fisica,Belo Horizonte,MG,oficina
+497,CLI-0497,pessoa_fisica,Maringá,PR,varejo
+498,CLI-0498,pessoa_fisica,Belo Horizonte,MG,oficina
+499,CLI-0499,pessoa_fisica,Ribeirão Preto,SP,consumidor_final
+500,CLI-0500,pessoa_fisica,São Paulo,SP,oficina

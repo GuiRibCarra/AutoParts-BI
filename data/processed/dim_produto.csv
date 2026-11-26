@@ -1,0 +1,201 @@
+﻿id_produto,sku,nome_produto,id_categoria,id_fornecedor,preco_venda_atual,custo_unitario_atual,estoque_minimo,prazo_reposicao_dias,ativo
+1,AP-0001,Junta do cabeçote - Linha A,1,2,584.16,284.75,10,3,True
+2,AP-0002,Bomba de óleo - Linha B,1,11,312.77,202.71,9,7,True
+3,AP-0003,Correia dentada - Linha C,1,13,395.91,255.05,7,5,True
+4,AP-0004,Tensor da correia - Linha Premium,1,15,100.52,59.87,15,9,True
+5,AP-0005,Pistão - Linha Econômica,1,9,80.69,47.24,14,9,True
+6,AP-0006,Jogo de anéis - Linha A,1,5,801.41,389.78,14,5,True
+7,AP-0007,Bronzina - Linha B,1,14,149.65,88.86,8,5,True
+8,AP-0008,Válvula de admissão - Linha C,1,11,256.12,148.69,4,12,True
+9,AP-0009,Válvula de escape - Linha Premium,1,9,178.20,111.46,14,11,True
+10,AP-0010,Coxim do motor - Linha Econômica,1,10,707.55,476.99,3,14,True
+11,AP-0011,Retentor do virabrequim - Linha A,1,14,41.69,29.32,15,5,True
+12,AP-0012,Bomba de combustível - Linha B,1,11,158.79,96.40,10,7,True
+13,AP-0013,Coletor de admissão - Linha C,1,9,909.88,437.15,12,6,True
+14,AP-0014,Sensor de rotação - Linha Premium,1,13,494.18,351.27,12,7,True
+15,AP-0015,Junta do cárter - Linha Econômica,1,13,182.93,110.81,6,3,True
+16,AP-0016,Tampa de válvulas - Linha A,1,2,333.44,177.01,5,12,True
+17,AP-0017,Filtro de respiro - Linha B,1,6,104.64,60.06,6,3,True
+18,AP-0018,Polia do virabrequim - Linha C,1,10,224.42,152.71,7,13,True
+19,AP-0019,Tucho hidráulico - Linha Premium,1,5,243.19,167.83,14,5,True
+20,AP-0020,Jogo de juntas - Linha Econômica,1,12,539.66,320.06,12,5,True
+21,AP-0021,Cabeçote - Linha A,1,2,659.83,364.76,8,4,True
+22,AP-0022,Radiador de óleo - Linha B,1,8,684.81,444.81,3,10,True
+23,AP-0023,Corrente de comando - Linha C,1,12,898.25,464.44,5,13,True
+24,AP-0024,Guia de válvula - Linha Premium,1,9,836.65,468.23,3,11,True
+25,AP-0025,Vareta de óleo - Linha Econômica,1,2,643.32,355.55,6,11,True
+26,AP-0026,Pastilha de freio - Linha A,2,12,373.39,213.51,7,5,True
+27,AP-0027,Disco de freio - Linha B,2,2,440.01,307.98,5,11,True
+28,AP-0028,Tambor de freio - Linha C,2,7,561.86,390.51,7,4,True
+29,AP-0029,Lona de freio - Linha Premium,2,14,136.98,71.18,3,13,True
+30,AP-0030,Cilindro de roda - Linha Econômica,2,7,515.23,250.29,9,8,True
+31,AP-0031,Cilindro mestre - Linha A,2,3,47.98,29.59,12,11,True
+32,AP-0032,Servo-freio - Linha B,2,7,221.64,153.32,12,3,True
+33,AP-0033,Fluido de freio - Linha C,2,10,215.61,148.97,3,13,True
+34,AP-0034,Flexível de freio - Linha Premium,2,4,432.55,218.67,4,3,True
+35,AP-0035,Pinça de freio - Linha Econômica,2,15,226.13,115.64,8,3,True
+36,AP-0036,Reparo de pinça - Linha A,2,13,283.72,191.62,11,5,True
+37,AP-0037,Sensor ABS - Linha B,2,10,497.51,266.27,7,13,True
+38,AP-0038,Cubo de roda - Linha C,2,14,105.00,68.31,12,14,True
+39,AP-0039,Válvula equalizadora - Linha Premium,2,11,416.16,293.48,11,12,True
+40,AP-0040,Interruptor do pedal - Linha Econômica,2,5,550.61,333.86,8,8,True
+41,AP-0041,Sapatas de freio - Linha A,2,7,382.16,191.54,6,3,True
+42,AP-0042,Parafuso de roda - Linha B,2,9,31.04,18.85,13,11,True
+43,AP-0043,Mola de retorno - Linha C,2,15,38.58,23.27,14,9,True
+44,AP-0044,Kit de freio - Linha Premium,2,14,516.31,292.91,7,6,True
+45,AP-0045,Tubo de freio - Linha Econômica,2,4,135.73,94.62,14,11,True
+46,AP-0046,Reservatório de fluido - Linha A,2,8,204.93,141.99,9,11,True
+47,AP-0047,Cabo de freio - Linha B,2,13,532.20,272.75,10,13,True
+48,AP-0048,Anel ABS - Linha C,2,14,370.57,259.51,11,14,True
+49,AP-0049,Suporte de pinça - Linha Premium,2,14,547.62,371.64,7,11,True
+50,AP-0050,Guia de pinça - Linha Econômica,2,11,166.00,115.63,4,9,True
+51,AP-0051,Amortecedor dianteiro - Linha A,3,8,302.90,200.00,6,11,True
+52,AP-0052,Amortecedor traseiro - Linha B,3,4,728.69,461.96,12,5,True
+53,AP-0053,Bandeja de suspensão - Linha C,3,2,143.56,92.60,12,7,True
+54,AP-0054,Pivô de suspensão - Linha Premium,3,10,745.34,413.07,6,9,True
+55,AP-0055,Bieleta - Linha Econômica,3,5,622.02,405.65,6,12,True
+56,AP-0056,Bucha de bandeja - Linha A,3,6,121.16,58.54,8,14,True
+57,AP-0057,Terminal de direção - Linha B,3,11,763.75,521.16,5,5,True
+58,AP-0058,Axial de direção - Linha C,3,11,488.47,339.41,15,14,True
+59,AP-0059,Caixa de direção - Linha Premium,3,13,98.01,59.00,15,7,True
+60,AP-0060,Mola helicoidal - Linha Econômica,3,15,774.80,390.39,11,3,True
+61,AP-0061,Coxim do amortecedor - Linha A,3,10,752.55,396.40,12,4,True
+62,AP-0062,Rolamento do coxim - Linha B,3,12,251.38,124.40,9,12,True
+63,AP-0063,Barra estabilizadora - Linha C,3,12,132.37,94.03,9,9,True
+64,AP-0064,Kit de batente - Linha Premium,3,10,632.98,364.38,8,9,True
+65,AP-0065,Coifa da homocinética - Linha Econômica,3,3,354.74,211.23,8,9,True
+66,AP-0066,Junta homocinética - Linha A,3,15,279.54,174.89,8,6,True
+67,AP-0067,Rolamento de roda - Linha B,3,8,174.79,121.04,9,9,True
+68,AP-0068,Braço oscilante - Linha C,3,9,123.04,81.33,13,3,True
+69,AP-0069,Bucha da barra - Linha Premium,3,11,389.18,270.91,6,9,True
+70,AP-0070,Terminal axial - Linha Econômica,3,5,464.64,306.57,13,7,True
+71,AP-0071,Bomba de direção - Linha A,3,13,505.34,325.43,15,12,True
+72,AP-0072,Reservatório de direção - Linha B,3,3,534.63,295.78,8,9,True
+73,AP-0073,Articulação da direção - Linha C,3,3,139.76,71.91,10,4,True
+74,AP-0074,Batente de suspensão - Linha Premium,3,1,590.01,409.43,12,4,True
+75,AP-0075,Kit de suspensão - Linha Econômica,3,10,477.56,331.88,6,10,True
+76,AP-0076,Bateria automotiva - Linha A,4,7,283.57,178.18,6,6,True
+77,AP-0077,Alternador - Linha B,4,1,633.02,426.89,14,3,True
+78,AP-0078,Motor de partida - Linha C,4,8,655.13,449.10,6,11,True
+79,AP-0079,Vela de ignição - Linha Premium,4,14,578.85,402.33,5,13,True
+80,AP-0080,Bobina de ignição - Linha Econômica,4,15,211.42,144.75,9,11,True
+81,AP-0081,Cabo de vela - Linha A,4,6,435.92,313.35,5,7,True
+82,AP-0082,Farol dianteiro - Linha B,4,14,38.19,21.82,4,9,True
+83,AP-0083,Lanterna traseira - Linha C,4,1,207.54,112.83,5,11,True
+84,AP-0084,Lâmpada automotiva - Linha Premium,4,6,823.76,416.46,14,4,True
+85,AP-0085,Fusível - Linha Econômica,4,2,419.94,258.72,12,13,True
+86,AP-0086,Relé auxiliar - Linha A,4,2,360.33,243.41,9,11,True
+87,AP-0087,Sensor de temperatura - Linha B,4,6,781.34,561.78,5,6,True
+88,AP-0088,Sensor de oxigênio - Linha C,4,8,134.47,91.85,10,12,True
+89,AP-0089,Chicote elétrico - Linha Premium,4,3,452.70,254.17,7,3,True
+90,AP-0090,Interruptor de luz - Linha Econômica,4,3,75.81,48.57,8,12,True
+91,AP-0091,Módulo de ignição - Linha A,4,9,789.76,467.36,10,8,True
+92,AP-0092,Regulador de voltagem - Linha B,4,15,202.49,110.51,10,12,True
+93,AP-0093,Motor do limpador - Linha C,4,6,314.34,154.17,15,12,True
+94,AP-0094,Palheta do limpador - Linha Premium,4,1,808.24,448.40,4,10,True
+95,AP-0095,Sensor de estacionamento - Linha Econômica,4,1,23.17,11.60,5,5,True
+96,AP-0096,Buzina - Linha A,4,9,241.75,128.08,3,3,True
+97,AP-0097,Comutador de partida - Linha B,4,7,184.15,131.56,3,12,True
+98,AP-0098,Conector elétrico - Linha C,4,14,562.68,324.11,3,14,True
+99,AP-0099,Fita isolante - Linha Premium,4,8,796.71,544.38,3,4,True
+100,AP-0100,Fusível principal - Linha Econômica,4,12,263.20,150.80,14,8,True
+101,AP-0101,Kit de embreagem - Linha A,5,7,1096.37,707.57,8,9,True
+102,AP-0102,Disco de embreagem - Linha B,5,8,30.17,14.55,12,6,True
+103,AP-0103,Platô de embreagem - Linha C,5,8,1007.58,663.30,4,7,True
+104,AP-0104,Rolamento de embreagem - Linha Premium,5,9,961.89,482.10,13,9,True
+105,AP-0105,Cilindro auxiliar - Linha Econômica,5,15,535.85,273.95,9,10,True
+106,AP-0106,Cilindro mestre de embreagem - Linha A,5,8,75.95,40.28,13,14,True
+107,AP-0107,Cabo de embreagem - Linha B,5,2,454.41,300.05,14,7,True
+108,AP-0108,Óleo de câmbio - Linha C,5,8,990.15,596.99,15,6,True
+109,AP-0109,Coxim do câmbio - Linha Premium,5,13,541.53,375.07,13,10,True
+110,AP-0110,Trizeta - Linha Econômica,5,12,915.10,580.80,7,7,True
+111,AP-0111,Tulipa - Linha A,5,7,1081.05,521.31,9,14,True
+112,AP-0112,Semi-eixo - Linha B,5,9,808.09,549.85,3,5,True
+113,AP-0113,Retentor do câmbio - Linha C,5,11,187.45,96.21,12,3,True
+114,AP-0114,Engrenagem - Linha Premium,5,5,613.38,338.37,9,9,True
+115,AP-0115,Garfo seletor - Linha Econômica,5,7,315.43,207.41,8,6,True
+116,AP-0116,Junta do câmbio - Linha A,5,10,341.11,236.13,13,13,True
+117,AP-0117,Volante do motor - Linha B,5,11,1147.96,721.81,15,6,True
+118,AP-0118,Conversor de torque - Linha C,5,13,113.77,77.79,11,13,True
+119,AP-0119,Sensor de velocidade - Linha Premium,5,9,631.02,443.67,6,6,True
+120,AP-0120,Coifa do câmbio - Linha Econômica,5,6,801.92,417.51,11,13,True
+121,AP-0121,Cruzeta - Linha A,5,11,358.17,175.12,5,6,True
+122,AP-0122,Flange do cardã - Linha B,5,4,987.67,610.24,8,6,True
+123,AP-0123,Rolamento do cardã - Linha C,5,1,783.41,551.58,12,12,True
+124,AP-0124,Cabo seletor - Linha Premium,5,6,304.08,216.18,5,3,True
+125,AP-0125,Kit de reparo do câmbio - Linha Econômica,5,4,475.59,257.00,8,8,True
+126,AP-0126,Filtro de óleo - Linha A,6,14,118.29,75.72,12,14,True
+127,AP-0127,Filtro de ar - Linha B,6,3,95.99,67.82,11,11,True
+128,AP-0128,Filtro de combustível - Linha C,6,2,57.62,36.24,7,5,True
+129,AP-0129,Filtro de cabine - Linha Premium,6,11,40.97,26.48,15,4,True
+130,AP-0130,Óleo de motor 1L - Linha Econômica,6,6,194.60,131.35,9,10,True
+131,AP-0131,Óleo de motor 4L - Linha A,6,10,68.55,48.20,10,14,True
+132,AP-0132,Óleo sintético 1L - Linha B,6,9,215.31,123.95,6,4,True
+133,AP-0133,Óleo sintético 4L - Linha C,6,1,128.63,90.06,12,7,True
+134,AP-0134,Aditivo para radiador - Linha Premium,6,3,107.77,61.00,12,13,True
+135,AP-0135,Fluido hidráulico - Linha Econômica,6,8,12.97,6.95,3,3,True
+136,AP-0136,Graxa para rolamento - Linha A,6,14,181.67,103.41,14,9,True
+137,AP-0137,Desengripante - Linha B,6,9,92.88,45.55,11,5,True
+138,AP-0138,Limpa-contato - Linha C,6,7,162.30,97.77,3,5,True
+139,AP-0139,Filtro esportivo - Linha Premium,6,13,152.56,75.38,3,13,True
+140,AP-0140,Elemento filtrante - Linha Econômica,6,2,51.06,33.59,14,6,True
+141,AP-0141,Aditivo para combustível - Linha A,6,4,175.47,116.97,14,12,True
+142,AP-0142,Fluido de transmissão - Linha B,6,1,47.33,30.66,14,14,True
+143,AP-0143,Óleo de direção - Linha C,6,10,183.79,131.68,7,8,True
+144,AP-0144,Limpa-bico - Linha Premium,6,7,117.48,56.95,9,8,True
+145,AP-0145,Descarbonizante - Linha Econômica,6,11,172.93,119.67,10,6,True
+146,AP-0146,Filtro secador - Linha A,6,8,149.19,83.10,15,12,True
+147,AP-0147,Filtro separador - Linha B,6,3,51.84,25.05,4,7,True
+148,AP-0148,Óleo para diferencial - Linha C,6,7,19.37,12.72,4,3,True
+149,AP-0149,Graxa de lítio - Linha Premium,6,13,98.74,50.96,15,13,True
+150,AP-0150,Fluido de arrefecimento - Linha Econômica,6,6,115.23,79.63,9,8,True
+151,AP-0151,Radiador - Linha A,7,10,255.48,132.10,12,14,True
+152,AP-0152,Bomba d'água - Linha B,7,15,228.13,147.54,10,10,True
+153,AP-0153,Válvula termostática - Linha C,7,15,457.98,301.32,10,8,True
+154,AP-0154,Ventoinha - Linha Premium,7,4,195.28,135.64,14,11,True
+155,AP-0155,Eletroventilador - Linha Econômica,7,12,206.17,143.11,6,11,True
+156,AP-0156,Reservatório de expansão - Linha A,7,6,474.76,340.21,9,7,True
+157,AP-0157,Tampa do radiador - Linha B,7,9,95.20,55.30,11,12,True
+158,AP-0158,Mangueira superior - Linha C,7,8,438.91,256.65,6,14,True
+159,AP-0159,Mangueira inferior - Linha Premium,7,10,506.63,323.74,13,4,True
+160,AP-0160,Sensor de temperatura - Linha Econômica,7,5,407.29,268.51,14,11,True
+161,AP-0161,Carcaça da válvula - Linha A,7,2,51.45,26.35,14,14,True
+162,AP-0162,Defletor do radiador - Linha B,7,1,587.16,358.15,3,5,True
+163,AP-0163,Aditivo concentrado - Linha C,7,14,487.35,342.45,15,10,True
+164,AP-0164,Interruptor térmico - Linha Premium,7,8,580.59,289.21,13,5,True
+165,AP-0165,Radiador do ar quente - Linha Econômica,7,9,113.81,61.74,15,12,True
+166,AP-0166,Mangueira do ar quente - Linha A,7,3,463.35,326.47,15,6,True
+167,AP-0167,Abraçadeira - Linha B,7,6,658.76,452.64,9,5,True
+168,AP-0168,Polia da bomba d'água - Linha C,7,12,279.94,146.75,6,10,True
+169,AP-0169,Correia do ventilador - Linha Premium,7,11,614.53,410.33,15,12,True
+170,AP-0170,Tubo de água - Linha Econômica,7,10,540.23,387.28,12,9,True
+171,AP-0171,Junta da bomba d'água - Linha A,7,10,209.76,143.20,15,9,True
+172,AP-0172,Conector de mangueira - Linha B,7,14,313.65,175.42,13,12,True
+173,AP-0173,Flange de água - Linha C,7,8,153.24,82.24,11,6,True
+174,AP-0174,Trocador de calor - Linha Premium,7,3,618.28,424.29,3,10,True
+175,AP-0175,Kit de arrefecimento - Linha Econômica,7,3,465.09,290.80,9,12,True
+176,AP-0176,Tapete automotivo - Linha A,8,5,261.61,133.94,14,14,True
+177,AP-0177,Capa para volante - Linha B,8,14,163.12,79.15,13,10,True
+178,AP-0178,Câmera de ré - Linha C,8,12,470.62,316.75,12,4,True
+179,AP-0179,Sensor de estacionamento - Linha Premium,8,9,452.57,285.06,13,14,True
+180,AP-0180,Suporte para celular - Linha Econômica,8,6,77.11,43.05,10,11,True
+181,AP-0181,Carregador veicular - Linha A,8,3,132.46,82.25,14,6,True
+182,AP-0182,Calha de chuva - Linha B,8,12,371.45,235.14,11,7,True
+183,AP-0183,Friso lateral - Linha C,8,5,337.93,236.32,6,13,True
+184,AP-0184,Protetor de cárter - Linha Premium,8,2,313.23,189.11,5,7,True
+185,AP-0185,Engate para reboque - Linha Econômica,8,11,375.92,195.38,9,10,True
+186,AP-0186,Capa para banco - Linha A,8,8,482.29,275.47,5,11,True
+187,AP-0187,Organizador de porta-malas - Linha B,8,12,101.80,63.06,8,8,True
+188,AP-0188,Triângulo de segurança - Linha C,8,2,334.06,226.47,9,3,True
+189,AP-0189,Macaco hidráulico - Linha Premium,8,8,338.50,181.40,7,7,True
+190,AP-0190,Chave de roda - Linha Econômica,8,15,120.09,82.65,11,8,True
+191,AP-0191,Cabo auxiliar - Linha A,8,9,87.10,60.59,7,11,True
+192,AP-0192,Cabo de bateria - Linha B,8,10,155.21,104.04,9,11,True
+193,AP-0193,Extintor veicular - Linha C,8,10,131.71,66.45,13,6,True
+194,AP-0194,Aromatizante - Linha Premium,8,8,187.93,104.22,15,7,True
+195,AP-0195,Cera automotiva - Linha Econômica,8,6,339.91,223.65,3,10,True
+196,AP-0196,Limpador de para-brisa - Linha A,8,9,353.00,194.72,9,4,True
+197,AP-0197,Capa automotiva - Linha B,8,7,336.88,197.43,11,4,True
+198,AP-0198,Lâmpada LED - Linha C,8,5,236.88,139.99,12,13,True
+199,AP-0199,Moldura de painel - Linha Premium,8,1,497.03,312.22,9,5,True
+200,AP-0200,Alarme automotivo - Linha Econômica,8,5,342.12,193.98,13,7,True
